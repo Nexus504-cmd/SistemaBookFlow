@@ -23,8 +23,8 @@ com\bookflow\bookflow_maven\vista\prestamo\opciones\panel_detalle_prestamo$4.cla
 com\bookflow\bookflow_maven\facade\SancionF.class
 com\bookflow\bookflow_maven\vista\prestamo\opciones\panel_prestamo_o$2.class
 com\bookflow\bookflow_maven\vista\prueba.class
-com\bookflow\bookflow_maven\composite\libro\NewMain.class
 com\bookflow\bookflow_maven\dao\AutorDAO.class
+com\bookflow\bookflow_maven\vista\login_registro\Login$4.class
 com\bookflow\bookflow_maven\vista\libro\opciones\form_panel_libro$3.class
 com\bookflow\bookflow_maven\vista\libro\opciones\panel_seccion$1.class
 com\bookflow\bookflow_maven\vista\prestamo\opciones\panel_detalle_prestamo.class
@@ -148,6 +148,7 @@ com\bookflow\bookflow_maven\dao\PrestamoDAO.class
 com\bookflow\bookflow_maven\entidades\Lector.class
 com\bookflow\bookflow_maven\entidades\Estante.class
 com\bookflow\bookflow_maven\vista\lector\prestamos\panel_detalle_prestamo$5.class
+com\bookflow\bookflow_maven\vista\login_registro\Login$5.class
 com\bookflow\bookflow_maven\conexion\ConexionSingleton.class
 com\bookflow\bookflow_maven\vista\libro\opciones\form_panel_seccion.class
 com\bookflow\bookflow_maven\vista\devolucion\opciones\panel_detalle_devolucion$5.class

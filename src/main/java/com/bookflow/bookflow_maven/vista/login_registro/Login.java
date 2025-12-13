@@ -8,6 +8,7 @@ import com.bookflow.bookflow_maven.daoimpl.LectorDAOIMPL;
 import com.bookflow.bookflow_maven.entidades.Lector;
 import com.bookflow.bookflow_maven.vista.index;
 import com.bookflow.bookflow_maven.vista.index_lector;
+import java.awt.Color;
 import javax.swing.JOptionPane;
 
 /**
@@ -60,20 +61,27 @@ public class Login extends javax.swing.JFrame {
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jLabel1.setFont(new java.awt.Font("Segoe UI", 1, 48)); // NOI18N
-        jLabel1.setForeground(new java.awt.Color(0, 0, 0));
         jLabel1.setText("Login");
         jPanel1.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(160, 40, 130, -1));
 
-        txtContraseña.setBackground(new java.awt.Color(255, 255, 255));
         txtContraseña.setForeground(new java.awt.Color(204, 204, 255));
         txtContraseña.setText("contraseña");
         txtContraseña.setBorder(javax.swing.BorderFactory.createEtchedBorder());
+        txtContraseña.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mousePressed(java.awt.event.MouseEvent evt) {
+                txtContraseñaMousePressed(evt);
+            }
+        });
         jPanel1.add(txtContraseña, new org.netbeans.lib.awtextra.AbsoluteConstraints(130, 190, 250, 30));
 
-        txtDNI.setBackground(new java.awt.Color(255, 255, 255));
         txtDNI.setForeground(new java.awt.Color(204, 204, 255));
         txtDNI.setText("DNI");
         txtDNI.setBorder(javax.swing.BorderFactory.createEtchedBorder());
+        txtDNI.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mousePressed(java.awt.event.MouseEvent evt) {
+                txtDNIMousePressed(evt);
+            }
+        });
         jPanel1.add(txtDNI, new org.netbeans.lib.awtextra.AbsoluteConstraints(130, 130, 250, 30));
 
         btnLogin.setBackground(new java.awt.Color(102, 0, 204));
@@ -86,9 +94,7 @@ public class Login extends javax.swing.JFrame {
         });
         jPanel1.add(btnLogin, new org.netbeans.lib.awtextra.AbsoluteConstraints(160, 310, 150, 50));
 
-        btnLogin1.setBackground(new java.awt.Color(255, 255, 255));
         btnLogin1.setFont(new java.awt.Font("Segoe UI", 0, 10)); // NOI18N
-        btnLogin1.setForeground(new java.awt.Color(0, 0, 0));
         btnLogin1.setText("Ingresar como Administrador");
         btnLogin1.setBorder(javax.swing.BorderFactory.createEmptyBorder(1, 1, 1, 1));
         btnLogin1.addActionListener(new java.awt.event.ActionListener() {
@@ -100,7 +106,6 @@ public class Login extends javax.swing.JFrame {
 
         panel_edit_index.add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(270, 100, 470, 440));
 
-        btnRegistrar.setBackground(new java.awt.Color(255, 255, 255));
         btnRegistrar.setFont(new java.awt.Font("Berlin Sans FB", 1, 24)); // NOI18N
         btnRegistrar.setForeground(new java.awt.Color(102, 0, 204));
         btnRegistrar.setText("Registrar");
@@ -184,6 +189,24 @@ public class Login extends javax.swing.JFrame {
         }
 
     }//GEN-LAST:event_btnLogin1ActionPerformed
+
+    private void txtDNIMousePressed(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_txtDNIMousePressed
+       if(txtDNI.getText().equals("DNI")){
+        txtDNI.setText("");
+        txtDNI.setForeground(Color.BLACK);}
+        if(String.valueOf(txtContraseña.getText()).isEmpty()){
+        txtContraseña.setText("contraseña");
+         txtContraseña.setForeground(Color.LIGHT_GRAY);}
+    }//GEN-LAST:event_txtDNIMousePressed
+
+    private void txtContraseñaMousePressed(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_txtContraseñaMousePressed
+    if(txtDNI.getText().isEmpty()){
+        txtDNI.setText("DNI");
+        txtDNI.setForeground(Color.LIGHT_GRAY);}
+        if(String.valueOf(txtContraseña.getText()).equals("contraseña")){
+        txtContraseña.setText("");
+         txtContraseña.setForeground(Color.BLACK);}
+    }//GEN-LAST:event_txtContraseñaMousePressed
 
     /**
      * @param args the command line arguments
